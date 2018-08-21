@@ -7,8 +7,6 @@ Once you do have an instance of the server up and running, you can find a [Quick
  * This deployment assumes an Ubuntu 16.04 server
  * For either installation, there are a host of variables that set default values. They are found in the `all.yml` file inside the `group_vars` folder as well as the `.env` file as well. Fill these out before you start your installation.
 
-    ```
-
 ## Security
  * This installation process and guide makes no attempt at providing security and/or protection of your server, its configuration, or its associated data. Only you can secure your own server with appropriate credentialing, networking, and application management. Please know that the default credentials are highly insecure and need to be changed; similarly, please ensure you have a locked down access to sensitive web locations such as your Solr server. There are many other steps you can take to secure your server, so consult your own internal policies or the appropriate IT team.
 
@@ -44,9 +42,6 @@ Once you do have an instance of the server up and running, you can find a [Quick
      ```
 
  * Clone this Github repository
-
- * Until the portal is unhidden, you'll need to login to your server and exchange SSH keys with Github. Generate an SSH key on the server that you'll be running the portal. Login to your Github profile. Go to Settings, SSH and GPG Keys. Add this SSH (public!) key to Github using the New SSH key button. On the server, then follow the instructions to test your SSH connection: https://help.github.com/articles/testing-your-ssh-connection/
-
 
  * Create your Mapping
    * Your data needs to go from nested XML into flattened Solr records. This will require you to create a mapping profile. Please refer to the `data-config.xml` file located in the Github repository at `/solr/configsets/um/`. The default build will create a portal that adheres to the Michigan Service Hub's metadata profile, which probably will not match your own. Please see `mapping.md` for the steps in creating this file. After you have written your own `data-config.xml` file, copy the `solrconfig.xml`, `schema.xml`, and `stopwords.txt` sample files from the same `um` directory, and place them all in a folder together. Move them to the server for later.
