@@ -9,5 +9,5 @@ This guide is divided into two sections: an guide for systems administrator and 
 
 ### Click below for the appropriate section
 
-* [Systems Administrators](getting_started_sa.md)
+* [Systems Administrators](Getting-Started-(Systems-Administrators))
 * [Portal Managers](getting_started_pm.md)
