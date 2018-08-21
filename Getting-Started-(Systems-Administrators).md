@@ -1,5 +1,3 @@
-# Getting Started (Systems Administrator)
-
 You will probably be most interested in knowing how to install the portal software. Before this happens, though, we would like to introduce you to the main components of the system.
 
 The portal is a combination of technologies. Strictly speaking, it runs the Spotlight add-on for a Project Blacklight instance. Spotlight is WYSIWYG system common within academic libraries that allows curators to create and display library materials online. The web application's code base is written in Ruby using the Rails framework. The portal uses the indexing software, Solr, to power its data display and search. Solr, in turn, gets its data from an external OAI-PMH feed; it is assumed that you or the portal manager will already have access to your own OAI feed and have a certain familiarity with the records it contains. Configuration and account data is stored in a Postgres database. These three systems (Spotlight, Solr, and Postgres) are the main components of the portal, and each is run and deployed as a container within Docker.
