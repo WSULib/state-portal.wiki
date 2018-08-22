@@ -67,7 +67,7 @@ Once you do have an instance of the server up and running, you can find a [Quick
    ```
 
  * Installing your Profile Mapper
-   * If you haven't already done so, you will need to create a metadata profile mapper that will 1) allow you to harvest metadata from your ready OAI endpoint and 2) transform those records into the form that the portal expects. You should have already consulted both the Mapping page as well as the earlier instructions that had you save your mapper (and associated files) to the server. Login to your server and run the following commands:
+   * If you haven't already done so, you will need to create a metadata profile mapper that will 1) allow you to harvest metadata from your ready OAI endpoint and 2) transform those records into the form that the portal expects. You should have already consulted both the [Mapping](Mapping) page as well as the earlier instructions that had you save your mapper (and associated files) to the server. Login to your server and run the following commands:
    ```
    cd /opt/state-portal
    docker cp -L LOCATION_TO_YOUR_FOLDER $(docker ps -q -f "name=spotlight_solr"):/opt/solr/server/solr/configsets
