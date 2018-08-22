@@ -1,8 +1,5 @@
 The information below explains how a systems administrator should install the state portal software. Some important items to note: deployment uses the Ansible provisioning software, which means you'll be running this deployment using software on your desktop. Also, the remote server to which the portal will be deployed needs resources that include at least 2 processor cores and 8GB of RAM.
 
-## QuickStart walkthrough
-Once you do have an instance of the server up and running, you can find a [QuickStart walkthrough here](LINK).
-
 ## Pre-Installation Notes:
  * This deployment assumes an Ubuntu 16.04 server
  * For either installation, there are a host of variables that set default values. They are found in the `all.yml` file inside the `group_vars` folder as well as the `.env` file as well. Fill these out before you start your installation.
