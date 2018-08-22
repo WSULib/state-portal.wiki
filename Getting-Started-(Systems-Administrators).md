@@ -10,4 +10,4 @@ Before the system can be deployed, two separate files containing vital system va
 #### Mapping data from OAI to Solr
 In order for the portal to have items show up on its front-end, it needs to have records harvested from an OAI feed, mapped to a Solr schema, and placed into the Solr index. Pending any custom display or programming on your part, a portion of this work has already been done. You do not need to edit the Solr schema. As it currently stands, records that have been successfully put into the Solr index should show up on the front-end without further work. The main part of the work is in the initial mapping. This [file](https://github.com/WSULib/state-portal/blob/master/solr/config/data-config.xml) should be updated. Please work with your portal manager to configure it correctly before/while you deploy Solr.
 
-Now onto the [installation section](../Installing-the-Portal).
+Now onto the [installation section](Installing-the-Portal).
