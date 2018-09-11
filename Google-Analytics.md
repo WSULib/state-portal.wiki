@@ -4,7 +4,7 @@ Google Analytics can be set to give reports on each exhibit within the portal.
 
 ### How to Install and Configure GA
 
-This step can either be completed before you run your initial installation or after the site is up and running. If you choose to configure Google Analytics after you have launched your site, you need to run the following command (as the portal user) within the server at `/opt/state-portal`: `docker-compose -p spotlight up --build -d web`
+This step can either be completed before you run your initial installation or after the site is up and running. If you choose to configure Google Analytics after you have launched your site, you need to run the following command (as the portal user) within the server at `/opt/state-portal`: `docker-compose -p spotlight up --build -d app`
 
 1. Setup your site within Google Analytics (please refer to Google Analytics documentation for how to do this.)
 1. Copy down your Tracking ID
