@@ -1,4 +1,4 @@
-The data powering the portal can come in a variety of forms. Primarily content is displayed through records harvested from an external OAI feed (Read more on data modeling and [mapping](Mapping) on how to configure your OAI feed). Additional records (called items) can be uploaded within the portal. Finally, discrete files can also be uploaded to the portal to display on an exhibit.
+The data powering the portal can come in a variety of forms. Content is displayed through records harvested from an external OAI feed (Read more on data modeling and [mapping](Mapping) on how to configure your OAI feed). Discrete files can also be uploaded to the portal to display on an exhibit; these files, however, need no configuration beyond what is built-in. The sections below will deal with items coming through an OAI feed.
 
 ### Data Modeling
 
