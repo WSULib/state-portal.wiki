@@ -16,7 +16,26 @@ It is recommended that you test all of these values before you install Solr. Mak
 
 ### (Optional) Loading a Previous GeoLocation Table
 
-If you have a previous instance of the portal running that has items in it, you will have a table full of geolocated places in your database. This data can be useful if you are moving data from one portal instance to another and saves you the effort of having the Google GeoLocation API run every time you import items. You can take this table and as a csv file, reimport the file. If already have this table saved as a CSV file, skip the next part. If you do not have this file already, run the following command: `ssh portal@Your_Portal_Name_here 'docker exec -tu postgres spotlight_db_1 psql -d spotlight_production -c "COPY geolocation TO STDOUT WITH CSV HEADER"' > geoloc.csv`. Next, copy your file to the server. Then, run the following command: `ssh portal@Your_Portal_Name_here 'docker exec -tu postgres spotlight_db_1 psql -d spotlight_production -c "COPY geolocation FROM '/path_to_csv_file' WITH FORMAT csv"'`
+If you have a previous instance of the portal running that has items in it, you will have a table full of geolocated places in your database. This data can be useful if you are moving data from one portal instance to another and saves you the effort of having the Google GeoLocation API run every time you import items. You can take this table and as a sql file, reimport the table. If already have this table saved as a sql file, skip the next part. If you do not have this file already, (assuming you're a linux/mac terminal) run the following command: 
+
+`ssh portal@Your_old_portal_instance 'docker exec -tu postgres spotlight_db_1 pg_dump spotlight_production -t geolocation' > geolocation.sql`
+
+The file should now be on your computer. Next, run the following command: 
+
+`cat geolocation.sql | ssh portal@Your_new_portal_instance 'docker exec -i spotlight_db_1 /usr/bin/psql -h localhost -U postgres spotlight_production'`
+
+Done.
+
+If this doesn't work for you or you don't have a native shell with ssh (i.e. Windows), the relevant commands are:
+
+* Login to your existing portal
+
+* Run: `docker exec -tu postgres spotlight_db_1 pg_dump spotlight_production -t geolocation > geolocation.sql`
+
+* Login and copy your sql file to your new server
+
+* Run: `cat geolocation.sql | docker exec -i spotlight_db_1 /usr/bin/psql -h localhost -U postgres spotlight_production`
+
 
 ### Running a Data Import
 
