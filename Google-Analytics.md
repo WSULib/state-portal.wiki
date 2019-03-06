@@ -1,8 +1,8 @@
 ## Configure Google Analytics
 
-Google Analytics can be set to give reports on each exhibit within the portal.
+Google Analytics can be set to give reports on each exhibit within the portal; however, the quickest way to get Analytics running is to simply edit the analytics template file (`_analytics.html.erb.example`) found in `app/views/shared` and rename it to `_analytics.html.erb`. Next, redeploy your Spotlight app running the following command within your repository's root directory: `docker-compose -p spotlight -f docker-compose.yml up --build -d app`. You won't get individual exhibit analytics with this method; if you're looking for that, then follow the directions below.
 
-### How to Install and Configure GA
+### How to Install and Configure GA (for individual exhibit analytics)
 
 This step can either be completed before you run your initial installation or after the site is up and running. If you choose to configure Google Analytics after you have launched your site, you need to run the following command (as the portal user) within the server at `/opt/state-portal`: `docker-compose -p spotlight up --build -d app`
 
